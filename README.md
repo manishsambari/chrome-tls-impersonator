@@ -151,8 +151,3 @@ chrome-tls-impersonator/
 2. **Cipher & Curve Alignment**: OpenSSL context options are configured to restrict supported groups to Chrome's default (`*X25519MLKEM768:*X25519:secp256r1:secp384r1`) and match Chrome's exact cipher suite order.
 3. **Certificate Compression**: Enables Brotli certificate decompression to replicate Chrome's `compress_certificate` extension.
 4. **Platform Sockets**: Uses native Winsock on Windows and POSIX sockets on Linux/macOS for the TCP connection before upgrading through OpenSSL.
-
----
-
-## 📄 License
-Check source files for license details or project origin.
